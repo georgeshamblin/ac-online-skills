@@ -1,0 +1,13 @@
+{
+  "name": "ac-online-skills",
+  "owner": {
+    "name": "Anderson Collaborative"
+  },
+  "plugins": [
+    {
+      "name": "ac-online-skills",
+      "source": "./",
+      "description": "89 digital marketing skills for Claude Code — paid ads, SEO, AEO/GEO, content, CRO, email, and analytics."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ac-online-skills",
+  "version": "1.0.0",
+  "description": "Digital marketing skills for Claude Code: paid ads, SEO, AEO/GEO, content, CRO, email, and analytics. The working online-marketing skill set from an Anderson Collaborative operator seat.",
+  "author": {
+    "name": "Anderson Collaborative"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketing", "seo", "aeo", "geo", "google-ads", "meta-ads",
+    "ppc", "cro", "content-marketing", "copywriting", "analytics"
+  ]
+}
